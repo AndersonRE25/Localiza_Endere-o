@@ -1,0 +1,95 @@
+/*  Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilos base para o corpo da página */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+
+  /* Padding separado para melhor entendimento */
+  padding-top: 20px;
+  padding-right: 20px;
+  padding-bottom: 20px;
+  padding-left: 20px;
+
+  line-height: 1.6;
+}
+
+/*Container principal */
+main {
+  max-width: 500px;
+  margin: 0 auto;
+  background-color: white;
+
+  /* Padding separado novamente */
+  padding-top: 20px;
+  padding-right: 20px;
+  padding-bottom: 20px;
+  padding-left: 20px;
+
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Labels e campos do formulário */
+form label {
+  display: block;
+  margin-bottom: 16px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+
+  /* Espaço interno do campo */
+  padding-top: 8px;
+  padding-right: 8px;
+  padding-bottom: 8px;
+  padding-left: 8px;
+
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+/* Estilos dos botões */
+button {
+  margin-top: 16px;
+
+  /* Padding claro e separado */
+  padding-top: 8px;
+  padding-right: 16px;
+  padding-bottom: 8px;
+  padding-left: 16px;
+
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button[type="submit"] {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+}
+
+button[type="submit"]:hover {
+  background-color: #45a049;
+}
+
+button#limpar {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  margin-left: 10px;
+}
+
+button#limpar:hover {
+  background-color: #d7372f;
+}
